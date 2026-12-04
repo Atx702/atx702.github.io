@@ -1,0 +1,10 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.essentialsuds.deadhouse",
+      "sha256_cert_fingerprints": ["92:2A:34:3A:46:15:52:05:57:2A:C9:5F:41:78:B3:8C:41:EA:25:E5:39:6E:24:CD:B6:45:50:C7:AD:DB:D9:36"]
+    }
+  }
+]
